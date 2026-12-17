@@ -1,7 +1,7 @@
 {
   "name": "Car Part #33",
   "description": "16-bit Pixel Car Parts NFT Collection — Collect all 6 parts to claim the real 2021 Nissan Versa!",
-  "image": "ipfs://bafybeihk7prhz7ds7mh5jhs4hhyaw5sattowxxtalp7fllwnkmjzraiqkm/33.png",
+  "image": "https://pinata.cloudbafybeihk7prhz7ds7mh5jhs4hhyaw5sattowxxtalp7fllwnkmjzraiqkm/33.png",
   "attributes": [
     {
       "trait_type": "Background",
