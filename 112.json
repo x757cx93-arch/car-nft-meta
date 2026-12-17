@@ -1,0 +1,23 @@
+{
+  "name": "Car Part #112",
+  "description": "16-bit Pixel Car Parts NFT Collection — Collect all 6 parts to claim the real 2021 Nissan Versa!",
+  "image": "ipfs://bafybeihk7prhz7ds7mh5jhs4hhyaw5sattowxxtalp7fllwnkmjzraiqkm/112.png",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Neon Garage"
+    },
+    {
+      "trait_type": "Part",
+      "value": "Exhaust"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Release Stage",
+      "value": "Stage 1 (Base)"
+    }
+  ]
+}
